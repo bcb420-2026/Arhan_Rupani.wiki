@@ -1,1 +1,2 @@
 - A docker file contains instructions to create an image, using the image a container is spin up using the run command, and inside this container you have a separate environment from the os to run your program which in principle doesn't touch the parts of your local disk and local os
+- Assignment 1 done!
