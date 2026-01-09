@@ -1,0 +1,1 @@
+I will use this document as lab journal to write about my progress and make notes throughout the duration of this course.
