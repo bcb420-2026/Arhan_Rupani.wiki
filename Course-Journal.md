@@ -10,4 +10,7 @@ docker run -e PASSWORD=changeit --rm -v /Users/arhanrupani/Desktop/Winter_26/BCB
 
 ### R functions notes
 
-- search() - shows which ones are currently loaded.
+- search() shows which ones are currently loaded.
+- mode() returns the mode of an object
+- typeof() returns its type
+- class() tells you what class it belongs to
