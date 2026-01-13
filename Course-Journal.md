@@ -2,3 +2,12 @@ I will use this document as lab journal to write about my progress and make note
 
 - in the homework assignment for docker I was able to write the docker file successfully and was also able to create the matrix and the desk object in R, however I ran into problems when using the DESeq() function :(
 Not sure how to fix that so I will ask about it to the prof + read more about deseq2 and dge in general
+
+### Command to start a container from BCB430 image
+```
+docker run -e PASSWORD=changeit --rm -v /Users/arhanrupani/Desktop/Winter_26/BCB420:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026-arm64
+```
+
+### R functions notes
+
+- search() - shows which ones are currently loaded.
