@@ -14,3 +14,6 @@ docker run -e PASSWORD=changeit --rm -v /Users/arhanrupani/Desktop/Winter_26/BCB
 - mode() returns the mode of an object
 - typeof() returns its type
 - class() tells you what class it belongs to
+- The seq() function is a flexible, generic way to generate sequences
+seq(from=2, to=6, by=2) 
+-
