@@ -20,3 +20,8 @@ seq(from=2, to=6, by=2)
 
 
 ***
+Jan 26, 2026
+Working on GEO exploration activity 
+- Includes some R related side quests as well
+### Namespace (R Packages by Wickham H. ch10.2)
+- search path system in R
