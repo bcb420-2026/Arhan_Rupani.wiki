@@ -17,3 +17,6 @@ docker run -e PASSWORD=changeit --rm -v /Users/arhanrupani/Desktop/Winter_26/BCB
 - The seq() function is a flexible, generic way to generate sequences
 seq(from=2, to=6, by=2) 
 - order()
+
+
+***
