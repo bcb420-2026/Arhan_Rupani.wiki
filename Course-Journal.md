@@ -24,4 +24,5 @@ Jan 26, 2026
 Working on GEO exploration activity 
 - Includes some R related side quests as well
 ### Namespace (R Packages by Wickham H. ch10.2)
-- search path system in R
+- search path system in R (ch10.3)
+- difference between attaching vs loading a packge (ch10.4)
