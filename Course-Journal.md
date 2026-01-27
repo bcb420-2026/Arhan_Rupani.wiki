@@ -20,9 +20,15 @@ seq(from=2, to=6, by=2)
 
 
 ***
-Jan 26, 2026
-Working on GEO exploration activity 
+
+## Working on GEO exploration activity (Jan 26, 2026)
 - Includes some R related side quests as well
 ### Namespace (R Packages by Wickham H. ch10.2)
 - search path system in R (ch10.3)
 - difference between attaching vs loading a packge (ch10.4)
+
+### Learning SQLite
+- https://dept.stat.lsa.umich.edu/~jerrick/courses/stat506_f24/07-sql.html#left-right-outer-joins. 
+Great resource to learn SQLite in R, very similar to prof's worksheet. 
+- Left join prioritizes the left table rows and right join priotizes right table rows
+- If one or more rows of the same elemnt present in joining then both the rows are kept
