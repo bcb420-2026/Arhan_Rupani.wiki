@@ -32,3 +32,12 @@ seq(from=2, to=6, by=2)
 Great resource to learn SQLite in R, very similar to prof's worksheet. 
 - Left join prioritizes the left table rows and right join priotizes right table rows
 - If one or more rows of the same elemnt present in joining then both the rows are kept
+
+
+
+
+***
+
+## Assignment 1
+
+Link to the assignment R notebook - 
