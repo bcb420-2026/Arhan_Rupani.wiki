@@ -40,7 +40,12 @@ Great resource to learn SQLite in R, very similar to prof's worksheet.
 
 ## Assignment 1
 
-TODO: 
-- Create a R mkdn layout 
-- Start pulling the GEO data
-Link to the assignment R notebook - 
+Useful functions learnt:
+R
+- paste0()
+- substring()
+- writeLines()
+
+Bash
+- while loop
+- IFS
