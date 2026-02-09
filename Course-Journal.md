@@ -49,3 +49,6 @@ R
 Bash
 - while loop
 - IFS
+
+Fun future TODOs: 
+- look into sparse matrices from the matrix package
