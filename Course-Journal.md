@@ -52,3 +52,4 @@ Bash
 
 Fun future TODOs: 
 - look into sparse matrices from the matrix package
+- learn how to control the yaxis spacings 
