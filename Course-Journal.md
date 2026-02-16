@@ -53,3 +53,10 @@ Bash
 Fun future TODOs: 
 - look into sparse matrices from the matrix package
 - learn how to control the yaxis spacings 
+
+Consistent guide for myself: \
+- First line of any code block is a comment
+about what the whole block does 
+- Other comments inside the block specify what a given block og code does 
+- The last comment in the block specifies the state of the 
+- Default directory presumed at the start of each code block is "/home/rstudio/projects"
