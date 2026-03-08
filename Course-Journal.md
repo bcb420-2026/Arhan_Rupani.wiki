@@ -60,3 +60,18 @@ about what the whole block does
 - Other comments inside the block specify what a given block og code does 
 - The last comment in the block specifies the state of the 
 - Default directory presumed at the start of each code block is "/home/rstudio/projects"
+
+***
+
+Annotations sources - journal entry
+
+
+
+***
+Gprofiler - journal entry
+
+
+
+
+***
+GSEA - journal entry
