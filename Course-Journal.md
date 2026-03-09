@@ -92,3 +92,6 @@ With your significantly up-regulated and down-regulated set of genes run a thres
 
 Present your results with the use of tables and screenshots. All figures should have appropriate figure legends.
 If using figures create a figures directory in your repo and make sure all references to the figures are relative in your Rmarkdown notebook.
+
+- how does the try and catch in r work?
+- gmt files stand for gen matrix transposed files which are a standardized waky to store gene-sets/pathways
