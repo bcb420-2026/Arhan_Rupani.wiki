@@ -95,3 +95,11 @@ If using figures create a figures directory in your repo and make sure all refer
 
 - how does the try and catch in r work?
 - gmt files stand for gen matrix transposed files which are a standardized waky to store gene-sets/pathways
+
+Ran ORA using g:Profiler with GO:BP, WikiPathways, and Reactome. Used exclude_iea = TRUE to keep annotations high-quality. Checked the version info for all three sources programmatically. Noticed that running ORA on the combined vs. split (up/down) gene lists gave noticeably different numbers of significant terms — the combined list was most permissive. Thought about using Jaccard similarity to formally compare the three result sets but decided it was out of scope.
+
+Tried running GSEA from R using the CLI but kept hitting errors I couldn't resolve. Eventually switched to the desktop GUI which worked fine. Used the C5 MsigDB geneset (c5.all.v2026.1.Hs.symbols.gmt). Generated the .rnk file using log10(p_val) * sign(avg_log2FC) as the ranking metric. Loaded the output TSV files back into R for display.
+
+Built the enrichment map in Cytoscape using permissive thresholds (p < 0.05, FDR < 0.25, overlap = 0.5). Used AutoAnnotate to cluster and label the network. The two major themes that emerged — ribosomal biogenesis/translation and growth factor receptor signaling — were consistent with what came out of ORA, which was reassuring. Could not get meta-cluster labels to display in the collapsed network view despite several attempts.
+
+Found literature supporting the ribosomal biogenesis finding in AML specifically (Chen et al., Robichaud et al.). The translation theme was the most dominant and novel finding relative to the original paper's analysis. Still need to fill in the TODO for the side-by-side ORA vs GSEA comparison table before final submission.
