@@ -103,3 +103,37 @@ Tried running GSEA from R using the CLI but kept hitting errors I couldn't resol
 Built the enrichment map in Cytoscape using permissive thresholds (p < 0.05, FDR < 0.25, overlap = 0.5). Used AutoAnnotate to cluster and label the network. The two major themes that emerged — ribosomal biogenesis/translation and growth factor receptor signaling — were consistent with what came out of ORA, which was reassuring. Could not get meta-cluster labels to display in the collapsed network view despite several attempts.
 
 Found literature supporting the ribosomal biogenesis finding in AML specifically (Chen et al., Robichaud et al.). The translation theme was the most dominant and novel finding relative to the original paper's analysis. Still need to fill in the TODO for the side-by-side ORA vs GSEA comparison table before final submission.
+
+
+***
+Assignment 3 (presentation notes)
+
+Objective is to communicate:
+1. Workflow
+2. key findings
+3. Interpretations
+
+presentation must be based on the ranked data and enrichment analysis performed in Assignment #1 and 2.
+
+Introduction:
+Clearly explains the biological question, dataset, and motivation
+- [] Brief summary of dataset
+- [ ] normalization / pipeline (DEG selection, log norm, etc etc)
+- [ ] (Assignment 1 stuff)
+
+Methods: 
+- [ ] Non-thresholded enrichment analysis approach
+- [ ] gene sets used
+- [ ] versions 
+- [ ] citations.
+
+Results:
+
+- [ ] Summary of enrichment results.
+- [ ] Cytoscape visualization (enrichment map screenshot, thresholds used).
+- [ ] Major themes and interpretation.
+
+Comparison: 
+- [ ] How do these results differ from thresholded analysis in Assignment #2?
+- [ ] Key insights: Biological relevance, literature support.
+- [ ] Optional deep dive: Post-analysis (TFs, miRNAs, drugs) or detailed pathway view.
